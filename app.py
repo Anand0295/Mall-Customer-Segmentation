@@ -24,7 +24,7 @@ cluster_category = saved_model["categories"]
 
 
 # load the dataset
-df = pd.read_csv("mall_customers_clustered.csv")
+df = pd.read_csv("mall_customer_clusters.csv")
 
 
 # user input
